@@ -1,0 +1,96 @@
+body {
+    background-color: #000;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.text-orange { color: #ff6600 !important; }
+.bg-orange { background-color: #ff6600 !important; }
+
+/* Sidebar stílus */
+#sidebar {
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    border-right: 1px solid #222;
+}
+
+/* Aktív menüpont narancssárga stílusa */
+.nav-link {
+    color: #bbb;
+    transition: 0.3s;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.nav-link:hover {
+    color: #ff6600;
+    background-color: #111;
+}
+
+.active-orange {
+    background-color: #ff6600 !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Logó forgatása */
+.custom-rotate {
+    width: 120px;
+    display: inline-block;
+    transform: rotate(-10deg);
+    transition: 0.3s;
+}
+
+/* Kártyák és Formok */
+.card {
+    border-radius: 15px;
+}
+
+.form-control {
+    background-color: #050505 !important;
+    border-color: #333 !important;
+    color: white !important;
+}
+
+.form-control:focus {
+    border-color: #ff6600 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 102, 0, 0.2);
+}
+
+.btn-orange {
+    background-color: #ff6600;
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-orange:hover {
+    background-color: #cc5200;
+}
+
+/* Monitor előnézet */
+.monitor-preview {
+    aspect-ratio: 16/9;
+    background: radial-gradient(circle, #1a1a1a 0%, #000 100%);
+    position: relative;
+    border: 8px solid #333;
+}
+/* Táblázat stílusok */
+.table {
+    border-color: #333;
+}
+
+.table thead th {
+    border-bottom: 2px solid #ff6600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.badge.bg-orange {
+    background-color: #ff6600 !important;
+    color: white;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
